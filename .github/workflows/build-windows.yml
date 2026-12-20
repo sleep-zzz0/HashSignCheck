@@ -24,13 +24,11 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: 📥 Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: 🐍 Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements-build.txt
       - name: 🧪 Run unit tests
         run: python -m unittest discover -s tests -v
 
@@ -40,13 +38,11 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: 📥 Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: 🐍 Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements-build.txt
       - name: 📦 Install PyInstaller
         run: python -m pip install --upgrade pip && python -m pip install -r requirements-build.txt
       - name: 🏗️ Build standalone GUI executable
@@ -58,7 +54,7 @@ jobs:
         run: if (!(Test-Path "dist/HashSignCheck.exe")) { throw "EXE was not produced" }
         shell: pwsh
       - name: 📤 Upload Windows executable
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: HashSignCheck-Windows-${{ github.sha }}
           path: dist/HashSignCheck.exe
