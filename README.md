@@ -1,5 +1,7 @@
 <div align="center">
 
+WARNING: THIS APP IS STILL IN THE DEMO PHASE. IF YOU WANT THE FULL EXPERIENCE, CLICK HERE AND SUBMIT A REQUEST—I’LL SEE EVERYTHING!
+
 # ◈ HashSignCheck
 ### 🔐 File Integrity  ·  🛡️ Digital Signature Intelligence  ·  ✨ Local-First Security
 
@@ -9,6 +11,8 @@
 [![Release](https://img.shields.io/github/v/release/YOUR-GITHUB-USERNAME/HashSignCheck?style=for-the-badge&logo=github)](https://github.com/YOUR-GITHUB-USERNAME/HashSignCheck/releases)
 [![Downloads](https://img.shields.io/github/downloads/YOUR-GITHUB-USERNAME/HashSignCheck/total?style=for-the-badge&logo=github)](https://github.com/YOUR-GITHUB-USERNAME/HashSignCheck/releases)
 [![License](https://img.shields.io/badge/license-Personal%20Use%20%26%20Support-8B5CF6?style=for-the-badge)](LICENSE)
+
+🌐Official link: shttps://hashsigncheck.github.io
 
 **A polished desktop toolkit for checking file fingerprints and Windows Authenticode signatures.**
 
