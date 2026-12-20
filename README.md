@@ -1,6 +1,6 @@
 <div align="center">
 
-WARNING: THIS APP IS STILL IN THE DEMO PHASE. IF YOU WANT THE FULL EXPERIENCE, CLICK HERE AND SUBMIT A REQUEST—I’LL SEE EVERYTHING!
+WARNING: THIS APP IS STILL IN THE DEMO PHASE. IF YOU WANT THE FULL EXPERIENCE, [CLICK HERE](https://github.com/sleep-zzz0/HashSignCheck/issues) AND SUBMIT A REQUEST—I’LL SEE EVERYTHING!
 
 # ◈ HashSignCheck
 ### 🔐 File Integrity  ·  🛡️ Digital Signature Intelligence  ·  ✨ Local-First Security
