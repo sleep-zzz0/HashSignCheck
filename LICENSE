@@ -1,0 +1,81 @@
+HashSignCheck Personal Use & Community Support License (PUCSL) v1.0
+
+Copyright (c) 2026 HashSignCheck contributors. All rights reserved.
+
+IMPORTANT: This is a custom source-available license. It is NOT an OSI-approved
+Open Source Initiative license. The repository may be publicly viewable on
+GitHub, but public visibility does not grant unrestricted reuse rights.
+
+1. LIMITED PERSONAL-USE PERMISSION
+The copyright holder grants you a personal, worldwide, non-exclusive,
+royalty-free, non-transferable, non-sublicensable permission to:
+
+  a. View and study the publicly available source code;
+  b. Download, install, and run the official application for your own
+     personal, non-commercial purposes;
+  c. Keep private copies and make private modifications for your own
+     personal, non-commercial purposes; and
+  d. Fork the repository for personal evaluation, learning, or the purpose
+     of proposing changes back to the project.
+
+2. RESTRICTIONS
+Unless you receive prior written permission from the copyright holder, you
+MAY NOT:
+
+  a. Sell, rent, lease, sublicense, or commercially exploit the application,
+     source code, modified versions, or binaries;
+  b. Republish, mirror, redistribute, or provide downloadable copies of the
+     source code or compiled application to others, whether for payment or
+     free, except for contributions submitted through the project's official
+     contribution process;
+  c. Claim that you created, own, maintain, or officially represent
+     HashSignCheck when you did not;
+  d. Remove, hide, alter, or misrepresent copyright notices, author credits,
+     provenance information, or this license;
+  e. Plagiarize the project, pass it off as your own work, impersonate the
+     project or its contributors, or use its identity to mislead others; or
+  f. Use the application or project materials to facilitate theft, fraud,
+     unauthorized access, malicious tampering, or other unlawful activity.
+
+3. COMMUNITY SUPPORT IS WELCOME
+You are welcome to support HashSignCheck by starring the repository, reporting
+bugs, suggesting features, improving documentation, submitting code
+contributions, helping other users, or providing voluntary sponsorship or
+donations where such options are offered.
+
+Support is entirely optional. No donation, sponsorship, star, or contribution
+is required to use the official application for permitted personal purposes.
+Support does not grant additional redistribution or commercial rights.
+
+4. CONTRIBUTIONS
+By intentionally submitting a contribution to the official project, you
+confirm that you have the right to submit it and grant the project maintainer
+permission to review, modify, incorporate, and distribute that contribution
+as part of HashSignCheck under this license or a later license clearly
+identified by the project. Do not submit code or materials you do not have
+permission to contribute.
+
+5. THIRD-PARTY MATERIALS
+Third-party components remain subject to their own licenses and notices.
+This license does not remove or replace those separate rights or obligations.
+
+6. TERMINATION
+The permissions in this license automatically terminate if you materially
+violate its terms. Upon termination, you must stop using and delete copies
+that you are not otherwise legally entitled to retain. The copyright holder
+may reinstate permission in writing.
+
+7. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+8. PERMISSION REQUESTS
+For commercial use, redistribution, sublicensing, or other permissions not
+expressly granted above, contact the project maintainer through the official
+GitHub repository.
+
+By using, copying, or modifying HashSignCheck, you acknowledge that you have
+read and agree to this license.

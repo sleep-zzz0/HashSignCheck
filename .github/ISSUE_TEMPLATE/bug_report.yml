@@ -1,0 +1,55 @@
+name: 🐛 Bug report
+description: Report a reproducible issue with HashSignCheck.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve HashSignCheck! Please do not attach private files, passwords, or secret keys.
+  - type: input
+    id: version
+    attributes:
+      label: Application version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: UI language
+      options:
+        - English
+        - Tiếng Việt
+        - Español
+        - Français
+        - Deutsch
+        - 日本語
+        - 简体中文
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact actions that trigger the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error details (remove personal information)
+    validations:
+      required: false
