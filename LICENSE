@@ -1,81 +1,150 @@
-HashSignCheck Personal Use & Community Support License (PUCSL) v1.0
+# HashSignCheck – All Rights Reserved License
 
-Copyright (c) 2026 HashSignCheck contributors. All rights reserved.
+**Copyright © 2026 HashSignCheck. All Rights Reserved.**
 
-IMPORTANT: This is a custom source-available license. It is NOT an OSI-approved
-Open Source Initiative license. The repository may be publicly viewable on
-GitHub, but public visibility does not grant unrestricted reuse rights.
+This project, including its source code, compiled binaries, documentation, configuration files, designs, branding, and other associated materials, is protected by copyright and applicable intellectual property laws.
 
-1. LIMITED PERSONAL-USE PERMISSION
-The copyright holder grants you a personal, worldwide, non-exclusive,
-royalty-free, non-transferable, non-sublicensable permission to:
+Making this repository publicly accessible does not mean that its contents are released under an open-source license or that unrestricted usage rights are granted.
 
-  a. View and study the publicly available source code;
-  b. Download, install, and run the official application for your own
-     personal, non-commercial purposes;
-  c. Keep private copies and make private modifications for your own
-     personal, non-commercial purposes; and
-  d. Fork the repository for personal evaluation, learning, or the purpose
-     of proposing changes back to the project.
+## 1. Public Access and Permitted Activities
 
-2. RESTRICTIONS
-Unless you receive prior written permission from the copyright holder, you
-MAY NOT:
+HashSignCheck welcomes community participation and encourages responsible discussion.
 
-  a. Sell, rent, lease, sublicense, or commercially exploit the application,
-     source code, modified versions, or binaries;
-  b. Republish, mirror, redistribute, or provide downloadable copies of the
-     source code or compiled application to others, whether for payment or
-     free, except for contributions submitted through the project's official
-     contribution process;
-  c. Claim that you created, own, maintain, or officially represent
-     HashSignCheck when you did not;
-  d. Remove, hide, alter, or misrepresent copyright notices, author credits,
-     provenance information, or this license;
-  e. Plagiarize the project, pass it off as your own work, impersonate the
-     project or its contributors, or use its identity to mislead others; or
-  f. Use the application or project materials to facilitate theft, fraud,
-     unauthorized access, malicious tampering, or other unlawful activity.
+Members of the public are permitted to:
 
-3. COMMUNITY SUPPORT IS WELCOME
-You are welcome to support HashSignCheck by starring the repository, reporting
-bugs, suggesting features, improving documentation, submitting code
-contributions, helping other users, or providing voluntary sponsorship or
-donations where such options are offered.
+- View and inspect the publicly available source code.
+- Read the project's documentation and technical information.
+- Ask questions about the project's functionality, development, and usage.
+- Participate in discussions and community forums.
+- Submit constructive suggestions, feedback, and feature requests.
+- Report bugs, security vulnerabilities, and other technical issues responsibly.
+- Share links to the official repository and its documentation, provided the original source and ownership are clearly credited.
+- Download and use official, unmodified releases for personal purposes.
 
-Support is entirely optional. No donation, sponsorship, star, or contribution
-is required to use the official application for permitted personal purposes.
-Support does not grant additional redistribution or commercial rights.
+These permissions are limited and do not transfer ownership or grant additional rights to the project's materials.
 
-4. CONTRIBUTIONS
-By intentionally submitting a contribution to the official project, you
-confirm that you have the right to submit it and grant the project maintainer
-permission to review, modify, incorporate, and distribute that contribution
-as part of HashSignCheck under this license or a later license clearly
-identified by the project. Do not submit code or materials you do not have
-permission to contribute.
+## 2. Copyright and Usage Restrictions
 
-5. THIRD-PARTY MATERIALS
-Third-party components remain subject to their own licenses and notices.
-This license does not remove or replace those separate rights or obligations.
+Unless prior written permission has been obtained from HashSignCheck, you are strictly prohibited from:
 
-6. TERMINATION
-The permissions in this license automatically terminate if you materially
-violate its terms. Upon termination, you must stop using and delete copies
-that you are not otherwise legally entitled to retain. The copyright holder
-may reinstate permission in writing.
+- Copying or reproducing the project's source code, in whole or in substantial part.
+- Redistributing, republishing, mirroring, or making unauthorized copies of the project's materials.
+- Modifying, adapting, translating, or creating derivative versions of the source code for distribution.
+- Repackaging or releasing modified versions of HashSignCheck under another name.
+- Selling, sublicensing, renting, or commercially exploiting the project's source code or materials.
+- Incorporating the project's code or substantial portions of it into another product or service.
+- Claiming that you are the original author, developer, or copyright owner of HashSignCheck.
+- Removing, hiding, altering, or falsifying copyright notices, attribution, or ownership information.
+- Using the project's name, branding, or identity in a way that falsely suggests official affiliation or authorization.
 
-7. NO WARRANTY
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
-LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+Public access to the repository does not constitute permission to perform any of the activities listed above.
 
-8. PERMISSION REQUESTS
-For commercial use, redistribution, sublicensing, or other permissions not
-expressly granted above, contact the project maintainer through the official
-GitHub repository.
+## 3. Prohibited and Unauthorized Activities
 
-By using, copying, or modifying HashSignCheck, you acknowledge that you have
-read and agree to this license.
+HashSignCheck is intended for legitimate and responsible purposes.
+
+The project must not be used, adapted, or incorporated into activities intended to:
+
+- Steal accounts, passwords, authentication tokens, session cookies, API keys, or other credentials.
+- Collect, extract, access, or disclose another person's private information without authorization.
+- Gain unauthorized access to computers, networks, applications, devices, or online services.
+- Impersonate individuals, organizations, applications, or legitimate services.
+- Develop, distribute, or operate malware, spyware, credential stealers, or other malicious software.
+- Bypass security protections for unauthorized access or data extraction.
+- Facilitate fraud, identity theft, account theft, or other forms of digital abuse.
+- Damage, disrupt, or interfere with systems or services belonging to others.
+
+Any use of HashSignCheck must comply with applicable laws and respect the privacy, security, and rights of other people.
+
+## 4. Community Discussions and Contributions
+
+HashSignCheck welcomes a respectful and constructive community.
+
+Users are encouraged to:
+
+- Ask technical and general questions.
+- Discuss the project's features and implementation.
+- Suggest improvements and new functionality.
+- Share constructive criticism.
+- Report bugs and unexpected behavior.
+- Discuss compatibility, performance, and potential issues.
+- Provide useful information that helps improve the project.
+
+However, community spaces must not be used to:
+
+- Share stolen accounts, passwords, tokens, or private credentials.
+- Publish personal or confidential information without authorization.
+- Distribute malware, malicious scripts, or harmful files.
+- Request assistance with stealing accounts or accessing systems without authorization.
+- Promote fraud, impersonation, or other abusive activities.
+- Spam, harass, threaten, or deliberately disrupt other community members.
+
+HashSignCheck reserves the right to moderate or remove content that violates these rules and to restrict participation where necessary.
+
+Submitting feedback or suggestions does not automatically grant permission to copy or redistribute the project's source code. Any code contributions must be discussed and approved separately.
+
+## 5. Ownership and Intellectual Property
+
+All rights, title, and interest in the HashSignCheck project and its original materials remain with the copyright owner.
+
+No ownership rights are transferred through:
+
+- Public access to this repository.
+- Viewing or inspecting the source code.
+- Downloading official releases.
+- Participating in discussions.
+- Submitting suggestions or bug reports.
+
+No permission should be assumed beyond the activities explicitly allowed in this document.
+
+Any additional permissions, exceptions, or licensing arrangements must be obtained through prior written authorization from HashSignCheck.
+
+## 6. Enforcement and Violations
+
+HashSignCheck reserves the right to take appropriate action when these terms are violated.
+
+Depending on the nature and severity of a violation, such actions may include:
+
+- Requesting the removal of unauthorized copies or distributions.
+- Requesting correction of false ownership or attribution claims.
+- Reporting copyright infringement to relevant platforms.
+- Restricting access to project community spaces.
+- Pursuing other remedies available under applicable laws.
+
+Nothing in this section limits any rights or remedies available to the copyright owner under applicable law.
+
+## 7. Disclaimer of Warranty
+
+HashSignCheck is provided on an **"AS IS"** and **"AS AVAILABLE"** basis, without warranties of any kind, whether express or implied, to the extent permitted by applicable law.
+
+The project owner does not guarantee that the software will be error-free, uninterrupted, compatible with every environment, or suitable for every particular purpose.
+
+Users are responsible for evaluating the software and determining whether it is appropriate for their intended use.
+
+## 8. Limitation of Liability
+
+To the extent permitted by applicable law, the project owner shall not be liable for indirect, incidental, special, consequential, or other damages resulting from the use, inability to use, or misuse of the project.
+
+Nothing in these terms excludes liability that cannot legally be excluded under applicable law.
+
+## 9. Changes to These Terms
+
+HashSignCheck reserves the right to revise, update, or replace these terms when necessary.
+
+Any updated version will be published in the official repository.
+
+Continued access to or use of the project after an update is subject to the applicable terms and laws.
+
+## 10. Final Statement
+
+HashSignCheck is publicly available for transparency, learning, discussion, feedback, and responsible personal use of official releases.
+
+Public visibility is not a transfer of copyright, ownership, or unrestricted usage rights.
+
+Respect the project, its developers, its community, and the rights of its owner.
+
+---
+
+**HashSignCheck**  
+**Copyright © 2026 HashSignCheck. All Rights Reserved.**  
+**Public Repository – Proprietary Rights Reserved.**
